@@ -27,7 +27,7 @@ The App signs you in anonymously when you first open it; no email or password is
 ## 4. Credits, Subscriptions and Payments
 
 ### 4.1 Credits
-Creating a video uses credits. New users may receive a small number of free credits. The number of credits a video needs is shown in the App before you create it. Credits are deducted only when a video is created successfully.
+Creating a video uses credits. New users may receive a small number of free credits. A video needs 1 credit for every 10 seconds of audio, rounded up, and the number is shown in the App before you create it. While a weekly subscription is active, creating videos does not use credits. Credits are deducted only when a video is created successfully.
 
 ### 4.2 Purchases
 You can buy credit packs and/or a subscription inside the App. All payments are processed by the **Apple App Store** (or Google Play, where available) and are charged to your store account. Prices are shown in the App before purchase and may vary by country.
@@ -53,7 +53,7 @@ When you upload a photo or record audio, you confirm that:
 You keep ownership of your content. You give us a limited, non-exclusive licence to store, process and transmit your photos, recordings and generated videos **only to provide the service to you**.
 
 ### 5.3 Processing by service providers
-To create your video, your photo and recording are sent to third-party service providers, including AI video generation (fal.ai), image hosting (ImgBB) and file hosting services, and our backend (Google Firebase). Purchases are handled by RevenueCat and the app stores. These providers process your content under their own terms. Uploaded files are stored at web addresses that are not listed publicly but can be opened by anyone who has the exact link. Please see our Privacy Policy for details.
+To create your video, your photo and recording are sent to third-party service providers, including AI video generation (Wiro), photo hosting (ImgBB), audio file hosting (fal.ai or Catbox), and our backend and video storage (Google Firebase). Purchases are handled by RevenueCat and the app stores. These providers process your content under their own terms. Uploaded files are stored at web addresses that are not listed publicly but can be opened by anyone who has the exact link. Please see our [Privacy Policy](https://github.com/dyuta6/Sora-2-by-AI-Video-Editor/blob/main/README.md) for details.
 
 ## 6. Prohibited Use
 
