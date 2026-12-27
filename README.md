@@ -27,7 +27,7 @@ The App signs you in anonymously when you first open it; no email or password is
 ## 4. Credits, Subscriptions and Payments
 
 ### 4.1 Credits
-Creating a video uses credits. New users may receive a small number of free credits. A video needs 1 credit for every 10 seconds of audio, rounded up, and the number is shown in the App before you create it. While a weekly subscription is active, creating videos does not use credits. Credits are deducted only when a video is created successfully.
+Creating a video uses credits. New users may receive a small number of free credits. A video needs 1 credit for every 10 seconds of audio, rounded up, and the number is shown in the App before you create it. The weekly subscription includes 14 credits for each weekly period. They are added when you open the App during that period, and videos created by subscribers use credits in the same way. Credits are deducted only when a video is created successfully.
 
 ### 4.2 Purchases
 You can buy credit packs and/or a subscription inside the App. All payments are processed by the **Apple App Store** (or Google Play, where available) and are charged to your store account. Prices are shown in the App before purchase and may vary by country.
