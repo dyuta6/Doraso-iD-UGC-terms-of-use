@@ -1,131 +1,100 @@
-# Terms of Use
+# Terms of Use – SpeakPic: Talking Photo AI
 
-**Important:** By downloading, installing, or using the **Doraso-İD UGC** mobile application, you agree to be bound by these Terms of Use. If you do not agree to these terms, please do not use our application.
+**Last Updated:** December 27, 2026
 
-## 1. Acceptance of Terms
+By downloading, installing or using **SpeakPic: Talking Photo AI** ("SpeakPic", "the App"), you agree to these Terms of Use ("Terms"). If you do not agree, please do not use the App.
 
-These Terms of Use ("Terms") govern your use of the **Doraso-İD UGC** mobile application ("App") provided by dyuta9 ("Company," "we," "us," or "our"). By accessing or using our App, you agree to comply with and be bound by these Terms.
+The App is provided by **Salih Girgin**, an individual developer ("we", "us", "our").
 
-## 2. Description of Service
+## 1. The Service
 
-**Doraso-İD UGC** is an artificial intelligence-powered mobile application that allows users to:
+SpeakPic uses artificial intelligence to turn a photo into a talking video. You:
 
-- Upload photos and transform them into talking videos using AI voice synthesis
-- Generate speech from text using various voice options
-- Create engaging video content with AI-generated voices
-- Purchase credits to access premium features
+1. select a photo of a person,
+2. record your own voice, and
+3. receive an AI-generated video in which the face in the photo moves and lip-syncs to your recording.
 
-## 3. User Accounts and Registration
+Generating a video can take several minutes. Finished videos are listed in the **My Videos** section of the App.
 
-### 3.1 Account Creation
+## 2. Eligibility
 
-To use certain features of the App, you may need to create an account. You agree to:
+You must be at least **13 years old** to use the App. If you are under the age of majority where you live, you may use the App only with the permission of a parent or legal guardian.
 
-- Provide accurate, current, and complete information
-- Maintain and update your account information
-- Keep your account credentials secure
-- Accept responsibility for all activities under your account
+## 3. Account
 
-### 3.2 Account Termination
+The App signs you in anonymously when you first open it; no email or password is needed. Your credits and your list of videos are linked to this anonymous account. If you delete the App or change devices, the anonymous account and its unused credits may not be recoverable.
 
-We reserve the right to suspend or terminate your account at any time for violation of these Terms or for any other reason at our sole discretion.
+## 4. Credits, Subscriptions and Payments
 
-## 4. Payment and Credits
+### 4.1 Credits
+Creating a video uses credits. New users may receive a small number of free credits. The number of credits a video needs is shown in the App before you create it. Credits are deducted only when a video is created successfully.
 
-### 4.1 Credit System
+### 4.2 Purchases
+You can buy credit packs and/or a subscription inside the App. All payments are processed by the **Apple App Store** (or Google Play, where available) and are charged to your store account. Prices are shown in the App before purchase and may vary by country.
 
-The App operates on a credit-based system where users purchase credits to access premium features. Credits are consumed when creating videos.
+### 4.3 Auto-Renewing Subscriptions
+- Subscriptions **renew automatically** at the end of each period (for example, weekly) at the price shown at purchase, unless auto-renew is turned off **at least 24 hours before** the end of the current period.
+- Your account will be charged for renewal within 24 hours before the end of the current period.
+- You can manage or cancel your subscription at any time in your device's **Settings → [your name] → Subscriptions** (iOS) or in the Google Play Store app (Android). Deleting the App does not cancel a subscription.
+- If a free trial is offered, any unused part of it is forfeited when you purchase a subscription.
 
-### 4.2 Pricing and Payment
+### 4.4 Refunds
+Refunds are handled by Apple or Google under their refund policies. You can request one at reportaproblem.apple.com (iOS) or through Google Play (Android). Except where required by law, purchased credits are non-refundable.
 
-- All prices are displayed in USD and are subject to change
-- Payments are processed through Apple App Store or Google Play Store
-- Credits are non-refundable except as required by law
-- Unused credits do not expire but may be subject to account inactivity policies
+## 5. Your Content and Consent
 
-### 4.3 Refunds
+### 5.1 Your responsibility
+When you upload a photo or record audio, you confirm that:
+- you own the content or have the right to use it;
+- **if the photo shows another person, you have that person's permission** (or, for a minor, their parent's or guardian's permission) to animate their image and make it appear to speak;
+- the content does not break any law or anyone else's rights.
 
-Refund requests must be submitted through the respective app store (Apple App Store or Google Play Store) in accordance with their refund policies.
+### 5.2 Licence to us
+You keep ownership of your content. You give us a limited, non-exclusive licence to store, process and transmit your photos, recordings and generated videos **only to provide the service to you**.
 
-## 5. User Content and Privacy
+### 5.3 Processing by service providers
+To create your video, your photo and recording are sent to third-party service providers, including AI video generation (fal.ai), image hosting (ImgBB) and file hosting services, and our backend (Google Firebase). Purchases are handled by RevenueCat and the app stores. These providers process your content under their own terms. Uploaded files are stored at web addresses that are not listed publicly but can be opened by anyone who has the exact link. Please see our Privacy Policy for details.
 
-### 5.1 Content Upload
+## 6. Prohibited Use
 
-By uploading photos or other content to the App, you represent and warrant that:
+You must not use the App to:
+- create content that is illegal, sexual, hateful, harassing, threatening or defamatory;
+- **impersonate a real person**, or create videos meant to mislead people into believing that someone said something they did not say;
+- create content involving a minor without their parent's or guardian's consent, or any content that sexualises minors;
+- use someone's likeness for fraud, scams, political disinformation or advertising without their consent;
+- infringe copyright, trademark, privacy or publicity rights;
+- reverse engineer, overload or attack the App or its services.
 
-- You own or have the right to use the content
-- The content does not violate any third-party rights
-- The content is not illegal, harmful, or inappropriate
-- You grant us a license to process your content for the purpose of providing our services
+You can report inappropriate content using the **report (flag) button** in the App. We may remove content and suspend access for users who break these Terms.
 
-### 5.2 Privacy
+## 7. AI-Generated Results
 
-Your privacy is important to us. Please review our Privacy Policy to understand how we collect, use, and protect your information.
+The results are created by AI and may be inaccurate, imperfect or unexpected. Videos are synthetic. Do not present them as real recordings of the person shown. We do not guarantee any particular quality or result.
 
-## 6. Prohibited Uses
+## 8. Availability and Changes
 
-You agree not to use the App for any of the following prohibited activities:
+We may change, suspend or discontinue all or part of the App at any time, including the AI providers we use. We try to keep the service available but do not guarantee that it will be uninterrupted or error-free.
 
-- Creating content that is illegal, harmful, threatening, or defamatory
-- Impersonating another person or entity
-- Uploading content that infringes on intellectual property rights
-- Attempting to reverse engineer or hack the App
-- Using the App for commercial purposes without permission
-- Creating deepfake or misleading content intended to deceive
-- Violating any applicable laws or regulations
+## 9. Intellectual Property
 
-## 7. Intellectual Property
+The App, its design, code and branding belong to us and are protected by law. These Terms do not give you any rights to them except to use the App as intended.
 
-### 7.1 Our Rights
+## 10. Disclaimer and Limitation of Liability
 
-The App and its original content, features, and functionality are owned by dyuta9 and are protected by international copyright, trademark, and other intellectual property laws.
+The App is provided **"as is"** and **"as available"**. To the maximum extent permitted by law, we are not liable for any indirect, incidental, special or consequential damages, or for loss of data or content, arising from your use of the App. Nothing in these Terms limits rights that you have under consumer protection law and that cannot be waived.
 
-### 7.2 User Content License
+## 11. Apple-Specific Terms
 
-You retain ownership of your uploaded content but grant us a limited, non-exclusive license to use, process, and store your content solely for the purpose of providing our services.
+These Terms are between you and us, not Apple. Apple is not responsible for the App or its content, and has no obligation to provide maintenance or support. Apple and its subsidiaries are third-party beneficiaries of these Terms and may enforce them. Your use of the App must also comply with Apple's [Standard Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
 
-## 8. Disclaimers and Limitations
+## 12. Governing Law
 
-### 8.1 Service Availability
+These Terms are governed by the laws of the **Republic of Türkiye**. This does not take away any mandatory consumer protection rights you have in your country of residence.
 
-We strive to provide reliable service but cannot guarantee that the App will be available at all times. We reserve the right to modify, suspend, or discontinue the service at any time.
+## 13. Changes to These Terms
 
-### 8.2 AI Technology
+We may update these Terms from time to time. The "Last Updated" date above shows when they last changed. If you keep using the App after a change, you accept the updated Terms.
 
-The App uses artificial intelligence technology that may not always produce perfect results. We do not guarantee the accuracy, quality, or suitability of AI-generated content.
+## 14. Contact
 
-### 8.3 Limitation of Liability
-
-To the maximum extent permitted by law, we shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use of the App.
-
-## 9. Indemnification
-
-You agree to indemnify and hold harmless dyuta9 from any claims, damages, or expenses arising from your use of the App or violation of these Terms.
-
-## 10. Modifications to Terms
-
-We reserve the right to modify these Terms at any time. We will notify users of significant changes through the App or other appropriate means. Continued use of the App after changes constitutes acceptance of the new Terms.
-
-## 11. Governing Law
-
-These Terms shall be governed by and construed in accordance with the laws of dyuta9, without regard to conflict of law principles.
-
-## 12. Severability
-
-If any provision of these Terms is found to be unenforceable or invalid, the remaining provisions will remain in full force and effect.
-
-## 13. Entire Agreement
-
-These Terms, together with our Privacy Policy, constitute the entire agreement between you and dyuta9 regarding the use of the App.
-
-## 14. Contact Information
-
-If you have any questions about these Terms of Use, please contact us at:
-
-- **Email:** dyuta6@gmail.com
-
----
-
-**Last Updated:** 1/10/2025
-
-*These Terms of Use are effective as of the date of your acceptance and will remain in effect until modified or terminated.*
+Questions about these Terms: **dyuta6@gmail.com**
